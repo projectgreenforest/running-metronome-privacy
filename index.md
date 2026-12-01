@@ -1,12 +1,12 @@
 Политика конфиденциальности
-Running Metronome
+Run App
 Русская версия
 Дата вступления в силу: 24.10.2026
 Разработчик: Victor Solovyev/Daniil Riasov
 Контакт: ProjectGreenForest@proton.me
-Эта политика объясняет, как Running Metronome для iPhone и Apple Watch обрабатывает информацию при использовании приложения.
+Эта политика объясняет, как Run App для iPhone и Apple Watch обрабатывает информацию при использовании приложения.
 1 Основной принцип
-Running Metronome работает без регистрации и пользовательского аккаунта.
+Run App работает без регистрации и пользовательского аккаунта.
 Приложение не отправляет созданные вами сценарии и настройки на серверы разработчика. В приложении нет рекламы, сторонних аналитических SDK и отслеживания пользователей между приложениями и сайтами.
 2 Информация на ваших устройствах
 Для работы приложения на ваших устройствах сохраняются:
@@ -42,15 +42,17 @@ Running Metronome работает без регистрации и пользо
 9 Изменения политики
 При изменении функций приложения или порядка обработки информации эта политика будет обновлена. Дата актуальной редакции указывается в начале каждой языковой версии.
 По вопросам конфиденциальности: ProjectGreenForest@proton.me.
+
+
 Privacy Policy
-Running Metronome
+Run App
 English version
 Effective date: 10/24/2026
 Developer: Victor Solovyev/Daniil Riasov
 Contact: ProjectGreenForest@proton.me
-This policy explains how Running Metronome for iPhone and Apple Watch handles information when you use the app.
+This policy explains how Run App for iPhone and Apple Watch handles information when you use the app.
 1 Core principle
-Running Metronome works without registration or a user account.
+Run App works without registration or a user account.
 The app does not send the scenarios you create or your settings to the developer’s servers. The app contains no advertising or third-party analytics SDKs and does not track users across apps or websites.
 2 Information on your devices
 The following information is stored on your devices to operate the app:
